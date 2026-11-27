@@ -215,7 +215,7 @@ export default {
             :href="project.github"
             target="_blank"
             rel="noopener noreferrer"
-            class="rounded-xl bg-gradient-to-r from-blue-500 to-indigo-500 px-5 py-3 text-sm font-semibold text-white shadow-[0_15px_30px_rgba(59,130,246,0.25)] transition hover:-translate-y-0.5 hover:brightness-110"
+            class="rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-5 py-3 text-sm font-semibold text-white shadow-[0_15px_30px_rgba(59,130,246,0.25)] transition hover:-translate-y-0.5 hover:brightness-110"
           >
             Voir le dépôt GitHub
           </a>

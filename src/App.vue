@@ -15,6 +15,14 @@ import { onMounted } from "vue";
 onMounted(() => {
   fetch("/api/visitor", {
     method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      referrer: document.referrer || null,
+      page: window.location.pathname,
+      userAgent: navigator.userAgent,
+    }),
   }).catch((error) => {
     console.error("Visitor notification error:", error);
   });
@@ -24,9 +32,9 @@ onMounted(() => {
 <template>
   <Navbar />
 
-  <main class="relative overflow-hidden bg-[#07131f]">
+  <main class="relative overflow-hidden bg-[#070b14]">
     <div class="absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circle_at_top,_rgba(96,165,250,0.12),_transparent_60%)]" />
-    <div class="absolute inset-x-0 top-[30rem] h-96 bg-[radial-gradient(circle_at_center,_rgba(139,92,246,0.08),_transparent_60%)]" />
+    <div class="absolute inset-x-0 top-[30rem] h-96 bg-[radial-gradient(circle_at_center,_rgba(239,68,68,0.06),_transparent_60%)]" />
 
     <div class="relative z-10">
       <Hero />

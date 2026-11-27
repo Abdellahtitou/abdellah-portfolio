@@ -67,7 +67,7 @@ export default {
 
         <a
           href="#contact"
-          class="rounded-xl bg-gradient-to-r from-blue-500 to-indigo-500 px-5 py-2.5 text-sm font-medium text-white shadow-[0_12px_24px_rgba(59,130,246,0.4)] transition hover:brightness-110"
+          class="rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-5 py-2.5 text-sm font-medium text-white shadow-[0_12px_24px_rgba(59,130,246,0.4)] transition hover:brightness-110"
         >
           Contact
         </a>
@@ -160,7 +160,7 @@ export default {
 
         <a
           href="#contact"
-          class="mt-4 rounded-xl bg-gradient-to-r from-blue-500 to-indigo-500 px-5 py-3 text-center font-medium text-white shadow-[0_12px_24px_rgba(59,130,246,0.4)]"
+          class="mt-4 rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-5 py-3 text-center font-medium text-white shadow-[0_12px_24px_rgba(59,130,246,0.4)]"
           @click="closeMenu"
         >
           Me contacter

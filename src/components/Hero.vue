@@ -14,7 +14,7 @@ export default {
     ></div>
 
     <div
-      class="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-violet-500/10 blur-3xl"
+      class="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-red-500/10 blur-3xl"
     ></div>
 
     <div
@@ -37,7 +37,7 @@ export default {
           class="text-5xl font-bold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl"
         >
           Abdellah
-          <span class="bg-gradient-to-r from-blue-400 via-indigo-400 to-violet-400 bg-clip-text text-transparent">Titou</span>
+          <span class="bg-gradient-to-r from-blue-400 via-blue-300 to-red-400 bg-clip-text text-transparent">Titou</span>
         </h1>
 
         <h2
@@ -64,7 +64,7 @@ export default {
         <div class="mt-8 flex flex-wrap gap-4">
           <a
             href="#projects"
-            class="rounded-xl bg-gradient-to-r from-blue-500 to-indigo-500 px-6 py-3 font-medium text-white shadow-[0_18px_30px_rgba(59,130,246,0.32)] transition hover:-translate-y-0.5 hover:brightness-110"
+            class="rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-6 py-3 font-medium text-white shadow-[0_18px_30px_rgba(59,130,246,0.32)] transition hover:-translate-y-0.5 hover:brightness-110"
           >
             Voir mon projet
           </a>
@@ -109,7 +109,7 @@ export default {
             href="https://wa.me/212669266600"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-sm font-medium text-slate-400 transition hover:text-emerald-400"
+            class="text-sm font-medium text-slate-400 transition hover:text-blue-400"
           >
             WhatsApp →
           </a>

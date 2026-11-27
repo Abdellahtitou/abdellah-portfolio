@@ -327,9 +327,9 @@ export default {
 
               <!-- API -->
               <div
-                class="rounded-2xl border border-cyan-500/30 bg-cyan-500/5 p-5 text-center"
+                class="rounded-2xl border border-blue-500/30 bg-blue-500/5 p-5 text-center"
               >
-                <p class="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                <p class="text-xs font-semibold uppercase tracking-wider text-blue-400">
                   API REST
                 </p>
                 <p class="mt-2 text-lg font-bold text-white">
@@ -357,9 +357,9 @@ export default {
 
               <!-- Backend -->
               <div
-                class="rounded-2xl border border-purple-500/30 bg-purple-500/5 p-5 text-center"
+                class="rounded-2xl border border-red-500/30 bg-red-500/5 p-5 text-center"
               >
-                <p class="text-xs font-semibold uppercase tracking-wider text-purple-400">
+                <p class="text-xs font-semibold uppercase tracking-wider text-red-400">
                   Backend
                 </p>
                 <p class="mt-2 text-lg font-bold text-white">
@@ -387,9 +387,9 @@ export default {
 
               <!-- Database -->
               <div
-                class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-5 text-center"
+                class="rounded-2xl border border-slate-700 bg-slate-900/60 p-5 text-center"
               >
-                <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400">
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">
                   Database
                 </p>
                 <p class="mt-2 text-lg font-bold text-white">
@@ -409,8 +409,8 @@ export default {
           <span class="font-semibold text-white">Architecture Full Stack :</span>
           Vue 3 pour le Frontend,
           <span class="text-blue-400">Laravel</span> pour le Backend,
-          une <span class="text-cyan-400">API REST</span> pour la communication
-          et <span class="text-emerald-400">MySQL</span> pour la gestion des
+          une <span class="text-blue-400">API REST</span> pour la communication
+          et <span class="text-blue-400">MySQL</span> pour la gestion des
           données.
         </p>
       </div>
