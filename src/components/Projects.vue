@@ -1,46 +1,45 @@
 <script setup lang="ts">
 const project = {
-  title: 'Application de gestion de location de voitures',
-  category: 'Projet Full Stack',
-  period: '2025 — 2026',
+  title: "Application de gestion de location de voitures",
+  category: "Projet Full Stack",
+  period: "2025 — 2026",
 
   description:
     "Application web complète dédiée à la gestion d'une activité de location de voitures. Le projet permet de centraliser la gestion des véhicules, clients, locations, contrats et opérations de maintenance à travers une architecture Frontend / Backend.",
 
   features: [
-    'Gestion des véhicules',
-    'Gestion des clients',
-    'Gestion des locations',
-    'Gestion des contrats',
-    'Gestion de la maintenance',
-    'Gestion des rendez-vous',
-    'Authentification sécurisée',
-    'API REST',
+    "Gestion des véhicules",
+    "Gestion des clients",
+    "Gestion des locations",
+    "Gestion des contrats",
+    "Gestion de la maintenance",
+    "Gestion des rendez-vous",
+    "Authentification sécurisée",
+    "API REST",
   ],
 
   technologies: [
-    'Vue 3',
-    'TypeScript',
-    'Vite',
-    'Laravel',
-    'PHP',
-    'MySQL',
-    'REST API',
-    'JWT',
-    'Postman',
-    'Git',
-    'GitHub',
+    "Vue 3",
+    "TypeScript",
+    "Vite",
+    "Laravel",
+    "PHP",
+    "MySQL",
+    "REST API",
+    "JWT",
+    "Postman",
+    "Git",
+    "GitHub",
   ],
 
-  github:
-  'https://github.com/Abdellahtitou/Gestion-de-location-de-voiture',
-}
+  github: "https://github.com/Abdellahtitou/Gestion-de-location-de-voiture",
+};
 </script>
 
 <script lang="ts">
 export default {
-  name: 'Projects',
-}
+  name: "Projects",
+};
 </script>
 
 <template>
@@ -48,37 +47,31 @@ export default {
     <div class="mx-auto max-w-6xl">
       <!-- Header -->
       <div class="mb-16 text-center">
-        <p
-          class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-500"
-        >
+        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-sky-500">
           Projet principal
         </p>
 
-        <h2 class="text-4xl font-bold text-white md:text-5xl">
-          Mon projet
-        </h2>
+        <h2 class="text-4xl font-bold text-white md:text-5xl">Mon projet</h2>
 
         <p class="mx-auto mt-4 max-w-2xl text-slate-400">
-          Un projet Full Stack réalisé autour d'une application réelle de
-          gestion de location de voitures.
+          Un projet Full Stack réalisé autour d'une application réelle de gestion de
+          location de voitures.
         </p>
       </div>
 
       <!-- Project Card -->
       <article
-        class="overflow-hidden rounded-3xl border border-blue-500/20 bg-slate-950 shadow-2xl shadow-blue-950/20"
+        class="overflow-hidden rounded-3xl border border-sky-500/20 bg-slate-950 shadow-2xl shadow-sky-950/20"
       >
         <!-- Top -->
         <div
-          class="border-b border-slate-800 bg-gradient-to-br from-blue-950/40 via-slate-950 to-slate-950 p-8 md:p-10"
+          class="border-b border-slate-800 bg-gradient-to-br from-sky-950/40 via-slate-950 to-slate-950 p-8 md:p-10"
         >
-          <div
-            class="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between"
-          >
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
             <div>
               <div class="mb-4 flex flex-wrap items-center gap-3">
                 <span
-                  class="rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1 text-xs font-semibold text-blue-400"
+                  class="rounded-full border border-sky-500/20 bg-sky-500/10 px-3 py-1 text-xs font-semibold text-sky-400"
                 >
                   {{ project.category }}
                 </span>
@@ -96,16 +89,14 @@ export default {
                 {{ project.title }}
               </h3>
 
-              <p
-                class="mt-5 max-w-3xl text-base leading-8 text-slate-400 md:text-lg"
-              >
+              <p class="mt-5 max-w-3xl text-base leading-8 text-slate-400 md:text-lg">
                 {{ project.description }}
               </p>
             </div>
 
             <!-- Project Icon -->
             <div
-              class="hidden h-20 w-20 shrink-0 items-center justify-center rounded-2xl border border-blue-500/20 bg-blue-500/10 lg:flex"
+              class="hidden h-20 w-20 shrink-0 items-center justify-center rounded-2xl border border-sky-500/20 bg-sky-500/10 lg:flex"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -113,7 +104,7 @@ export default {
                 viewBox="0 0 24 24"
                 stroke-width="1.5"
                 stroke="currentColor"
-                class="h-10 w-10 text-blue-500"
+                class="h-10 w-10 text-sky-500"
               >
                 <path
                   stroke-linecap="round"
@@ -131,7 +122,7 @@ export default {
           <div>
             <div class="mb-5 flex items-center gap-3">
               <div
-                class="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-500/10"
+                class="flex h-9 w-9 items-center justify-center rounded-lg bg-sky-500/10"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -139,7 +130,7 @@ export default {
                   viewBox="0 0 24 24"
                   stroke-width="1.5"
                   stroke="currentColor"
-                  class="h-5 w-5 text-blue-500"
+                  class="h-5 w-5 text-sky-500"
                 >
                   <path
                     stroke-linecap="round"
@@ -149,9 +140,7 @@ export default {
                 </svg>
               </div>
 
-              <h4 class="text-lg font-semibold text-white">
-                Fonctionnalités
-              </h4>
+              <h4 class="text-lg font-semibold text-white">Fonctionnalités</h4>
             </div>
 
             <div class="grid gap-3 sm:grid-cols-2">
@@ -160,9 +149,7 @@ export default {
                 :key="feature"
                 class="flex items-center gap-3 rounded-xl border border-slate-800 bg-slate-900/60 px-4 py-3"
               >
-                <span
-                  class="h-2 w-2 shrink-0 rounded-full bg-blue-500"
-                ></span>
+                <span class="h-2 w-2 shrink-0 rounded-full bg-sky-500"></span>
 
                 <span class="text-sm text-slate-400">
                   {{ feature }}
@@ -175,7 +162,7 @@ export default {
           <div>
             <div class="mb-5 flex items-center gap-3">
               <div
-                class="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-500/10"
+                class="flex h-9 w-9 items-center justify-center rounded-lg bg-sky-500/10"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -183,7 +170,7 @@ export default {
                   viewBox="0 0 24 24"
                   stroke-width="1.5"
                   stroke="currentColor"
-                  class="h-5 w-5 text-blue-500"
+                  class="h-5 w-5 text-sky-500"
                 >
                   <path
                     stroke-linecap="round"
@@ -193,16 +180,14 @@ export default {
                 </svg>
               </div>
 
-              <h4 class="text-lg font-semibold text-white">
-                Technologies utilisées
-              </h4>
+              <h4 class="text-lg font-semibold text-white">Technologies utilisées</h4>
             </div>
 
             <div class="flex flex-wrap gap-2">
               <span
                 v-for="technology in project.technologies"
                 :key="technology"
-                class="rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-sm font-medium text-slate-400 transition hover:border-blue-500/40 hover:text-blue-400"
+                class="rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-sm font-medium text-slate-400 transition hover:border-sky-500/40 hover:text-sky-400"
               >
                 {{ technology }}
               </span>
@@ -215,14 +200,14 @@ export default {
             :href="project.github"
             target="_blank"
             rel="noopener noreferrer"
-            class="rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-5 py-3 text-sm font-semibold text-white shadow-[0_15px_30px_rgba(59,130,246,0.25)] transition hover:-translate-y-0.5 hover:brightness-110"
+            class="rounded-xl bg-gradient-to-r from-sky-600 to-sky-500 px-5 py-3 text-sm font-semibold text-white shadow-[0_15px_30px_rgba(56,189,248,0.25)] transition hover:-translate-y-0.5 hover:brightness-110"
           >
             Voir le dépôt GitHub
           </a>
 
           <a
             href="#contact"
-            class="rounded-xl border border-slate-700 bg-slate-900/80 px-5 py-3 text-sm font-semibold text-slate-200 transition hover:border-blue-400 hover:text-blue-400"
+            class="rounded-xl border border-slate-700 bg-slate-900/80 px-5 py-3 text-sm font-semibold text-slate-200 transition hover:border-sky-400 hover:text-sky-400"
           >
             Me faire une proposition
           </a>
@@ -231,9 +216,7 @@ export default {
         <!-- Architecture -->
         <div class="border-t border-slate-800 p-8 md:p-10">
           <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
-            <p
-              class="text-xs font-semibold uppercase tracking-[0.2em] text-blue-500"
-            >
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-sky-500">
               Architecture
             </p>
 
@@ -244,42 +227,43 @@ export default {
                 class="w-full rounded-xl border border-slate-700 bg-slate-950 p-5 text-center md:w-auto md:flex-1"
               >
                 <p class="font-semibold text-white">Frontend</p>
-                <p class="mt-2 text-sm text-slate-500">
-                  Vue 3 · TypeScript · Vite
-                </p>
+                <p class="mt-2 text-sm text-slate-500">Vue 3 · TypeScript · Vite</p>
               </div>
 
-              <span class="text-blue-500">→</span>
+              <span class="text-sky-500">
+                <span class="hidden md:inline">→</span>
+                <span class="md:hidden">↓</span>
+              </span>
 
               <div
-                class="w-full rounded-xl border border-blue-500/20 bg-blue-500/5 p-5 text-center md:w-auto md:flex-1"
+                class="w-full rounded-xl border border-sky-500/20 bg-sky-500/5 p-5 text-center md:w-auto md:flex-1"
               >
                 <p class="font-semibold text-white">API REST</p>
-                <p class="mt-2 text-sm text-slate-500">
-                  HTTP · JSON · JWT
-                </p>
+                <p class="mt-2 text-sm text-slate-500">HTTP · JSON · JWT</p>
               </div>
 
-              <span class="text-blue-500">→</span>
+              <span class="text-sky-500">
+                <span class="hidden md:inline">→</span>
+                <span class="md:hidden">↓</span>
+              </span>
 
               <div
                 class="w-full rounded-xl border border-slate-700 bg-slate-950 p-5 text-center md:w-auto md:flex-1"
               >
                 <p class="font-semibold text-white">Backend</p>
-                <p class="mt-2 text-sm text-slate-500">
-                  Laravel · PHP
-                </p>
+                <p class="mt-2 text-sm text-slate-500">Laravel · PHP</p>
               </div>
 
-              <span class="text-blue-500">→</span>
+              <span class="text-sky-500">
+                <span class="hidden md:inline">→</span>
+                <span class="md:hidden">↓</span>
+              </span>
 
               <div
                 class="w-full rounded-xl border border-slate-700 bg-slate-950 p-5 text-center md:w-auto md:flex-1"
               >
                 <p class="font-semibold text-white">Database</p>
-                <p class="mt-2 text-sm text-slate-500">
-                  MySQL
-                </p>
+                <p class="mt-2 text-sm text-slate-500">MySQL</p>
               </div>
             </div>
           </div>
@@ -290,9 +274,7 @@ export default {
           class="flex flex-col gap-4 border-t border-slate-800 bg-slate-950 p-8 sm:flex-row sm:items-center sm:justify-between md:px-10"
         >
           <div>
-            <p class="font-semibold text-white">
-              Projet disponible sur GitHub
-            </p>
+            <p class="font-semibold text-white">Projet disponible sur GitHub</p>
 
             <p class="mt-1 text-sm text-slate-500">
               Consultez le code source et l'évolution du projet.
@@ -304,7 +286,7 @@ export default {
               :href="project.github"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 rounded-lg bg-blue-600 px-5 py-3 text-sm font-medium text-white transition hover:bg-blue-700"
+              class="inline-flex items-center justify-center gap-2 rounded-lg bg-sky-600 px-5 py-3 text-sm font-medium text-white transition hover:bg-sky-700"
             >
               Voir sur GitHub
 
@@ -331,7 +313,7 @@ export default {
 
             <a
               href="#contact"
-              class="inline-flex items-center justify-center rounded-lg border border-slate-700 px-5 py-3 text-sm font-medium text-slate-300 transition hover:border-blue-500 hover:text-blue-400"
+              class="inline-flex items-center justify-center rounded-lg border border-slate-700 px-5 py-3 text-sm font-medium text-slate-300 transition hover:border-sky-500 hover:text-sky-400"
             >
               Me contacter
             </a>

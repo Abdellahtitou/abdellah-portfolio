@@ -7,7 +7,7 @@ const education = [
     option: 'Option Full Stack',
     period: '2022 — 2024',
     type: 'Diplôme',
-    featured: true,
+    featugreen: true,
   },
   {
     school: 'Lycée Ibn Rochd',
@@ -16,7 +16,7 @@ const education = [
     option: 'Sciences de la Vie',
     period: '',
     type: 'Baccalauréat',
-    featured: false,
+    featugreen: false,
   },
 ]
 </script>
@@ -33,7 +33,7 @@ export default {
       <!-- Header -->
       <div class="mb-16 text-center">
         <p
-          class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-500"
+          class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-sky-500"
         >
           Formation
         </p>
@@ -63,15 +63,15 @@ export default {
           >
             <!-- Timeline point -->
             <div
-              class="absolute left-5 top-8 hidden h-3 w-3 -translate-x-1/2 rounded-full border-2 border-blue-500 bg-slate-950 md:block"
+              class="absolute left-5 top-8 hidden h-3 w-3 -translate-x-1/2 rounded-full border-2 border-sky-500 bg-slate-950 md:block"
             ></div>
 
             <!-- Card -->
             <div
               class="rounded-2xl border p-7 transition duration-300 md:p-8"
               :class="
-                item.featured
-                  ? 'border-blue-500/30 bg-blue-950/20 shadow-xl shadow-blue-950/10'
+                item.featugreen
+                  ? 'border-sky-500/30 bg-sky-950/20 shadow-xl shadow-sky-950/10'
                   : 'border-slate-800 bg-slate-900/60 hover:border-slate-700'
               "
             >
@@ -81,7 +81,7 @@ export default {
                 <div class="flex gap-4">
                   <!-- Icon -->
                   <div
-                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10"
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-500/10"
                   >
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
@@ -89,7 +89,7 @@ export default {
                       viewBox="0 0 24 24"
                       stroke-width="1.5"
                       stroke="currentColor"
-                      class="h-6 w-6 text-blue-500"
+                      class="h-6 w-6 text-sky-500"
                     >
                       <path
                         stroke-linecap="round"
@@ -106,8 +106,8 @@ export default {
                       </h3>
 
                       <span
-                        v-if="item.featured"
-                        class="rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1 text-xs font-medium text-blue-400"
+                        v-if="item.featugreen"
+                        class="rounded-full border border-sky-500/20 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-400"
                       >
                         Formation principale
                       </span>
@@ -121,7 +121,7 @@ export default {
 
                 <span
                   v-if="item.period"
-                  class="shrink-0 text-sm font-medium text-blue-500"
+                  class="shrink-0 text-sm font-medium text-sky-500"
                 >
                   {{ item.period }}
                 </span>
@@ -152,7 +152,7 @@ export default {
       >
         <div class="flex items-start gap-4">
           <div
-            class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10"
+            class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-500/10"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -160,7 +160,7 @@ export default {
               viewBox="0 0 24 24"
               stroke-width="1.5"
               stroke="currentColor"
-              class="h-6 w-6 text-blue-500"
+              class="h-6 w-6 text-sky-500"
             >
               <path
                 stroke-linecap="round"

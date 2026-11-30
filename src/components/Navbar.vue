@@ -16,14 +16,14 @@ export default {
 
 <template>
   <nav
-    class="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur-xl shadow-[0_10px_30px_rgba(15,23,42,0.35)]"
+    class="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur-xl shadow-[0_10px_30px_rgba(0,0,0,0.35)]"
   >
     <div
       class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4"
     >
       <a
         href="#home"
-        class="text-2xl font-bold tracking-tight text-white transition hover:text-blue-400"
+        class="text-2xl font-bold tracking-tight text-white transition hover:text-sky-400"
         @click="closeMenu"
       >
         Abdellah Titou
@@ -32,42 +32,42 @@ export default {
       <div class="hidden items-center gap-8 md:flex">
         <a
           href="#about"
-          class="text-sm text-slate-300 transition hover:text-blue-400"
+          class="text-sm text-slate-300 transition hover:text-sky-400"
         >
           À propos
         </a>
 
         <a
           href="#skills"
-          class="text-sm text-slate-300 transition hover:text-blue-400"
+          class="text-sm text-slate-300 transition hover:text-sky-400"
         >
           Compétences
         </a>
 
         <a
           href="#experience"
-          class="text-sm text-slate-300 transition hover:text-blue-400"
+          class="text-sm text-slate-300 transition hover:text-sky-400"
         >
           Expériences
         </a>
 
         <a
           href="#education"
-          class="text-sm text-slate-300 transition hover:text-blue-400"
+          class="text-sm text-slate-300 transition hover:text-sky-400"
         >
           Formation
         </a>
 
         <a
           href="#projects"
-          class="text-sm text-slate-300 transition hover:text-blue-400"
+          class="text-sm text-slate-300 transition hover:text-sky-400"
         >
           Projets
         </a>
 
         <a
           href="#contact"
-          class="rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-5 py-2.5 text-sm font-medium text-white shadow-[0_12px_24px_rgba(59,130,246,0.4)] transition hover:brightness-110"
+          class="rounded-xl bg-gradient-to-r from-sky-600 to-sky-500 px-5 py-2.5 text-sm font-medium text-white shadow-[0_12px_24px_rgba(56,189,248,0.4)] transition hover:brightness-110"
         >
           Contact
         </a>
@@ -75,7 +75,7 @@ export default {
 
       <button
         type="button"
-        class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700 bg-slate-900/80 text-slate-300 transition hover:border-blue-400 hover:text-blue-400 md:hidden"
+        class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700 bg-slate-900/80 text-slate-300 transition hover:border-sky-400 hover:text-sky-400 md:hidden"
         aria-label="Ouvrir le menu"
         @click="isMenuOpen = !isMenuOpen"
       >
@@ -120,7 +120,7 @@ export default {
       <div class="mx-auto flex max-w-6xl flex-col px-6 py-4">
         <a
           href="#about"
-          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-blue-400"
+          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-sky-400"
           @click="closeMenu"
         >
           À propos
@@ -128,7 +128,7 @@ export default {
 
         <a
           href="#skills"
-          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-blue-400"
+          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-sky-400"
           @click="closeMenu"
         >
           Compétences
@@ -136,7 +136,7 @@ export default {
 
         <a
           href="#experience"
-          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-blue-400"
+          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-sky-400"
           @click="closeMenu"
         >
           Expériences
@@ -144,7 +144,7 @@ export default {
 
         <a
           href="#education"
-          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-blue-400"
+          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-sky-400"
           @click="closeMenu"
         >
           Formation
@@ -152,7 +152,7 @@ export default {
 
         <a
           href="#projects"
-          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-blue-400"
+          class="border-b border-slate-800 py-4 text-slate-300 transition hover:text-sky-400"
           @click="closeMenu"
         >
           Projets
@@ -160,7 +160,7 @@ export default {
 
         <a
           href="#contact"
-          class="mt-4 rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-5 py-3 text-center font-medium text-white shadow-[0_12px_24px_rgba(59,130,246,0.4)]"
+          class="mt-4 rounded-xl bg-gradient-to-r from-sky-600 to-sky-500 px-5 py-3 text-center font-medium text-white shadow-[0_12px_24px_rgba(56,189,248,0.4)]"
           @click="closeMenu"
         >
           Me contacter

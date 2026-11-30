@@ -28,42 +28,42 @@ export default {
         <nav class="flex flex-wrap gap-x-6 gap-y-3">
           <a
             href="#home"
-            class="text-sm text-slate-400 transition hover:text-blue-500"
+            class="text-sm text-slate-400 transition hover:text-sky-500"
           >
             Accueil
           </a>
 
           <a
             href="#about"
-            class="text-sm text-slate-400 transition hover:text-blue-500"
+            class="text-sm text-slate-400 transition hover:text-sky-500"
           >
             À propos
           </a>
 
           <a
             href="#skills"
-            class="text-sm text-slate-400 transition hover:text-blue-500"
+            class="text-sm text-slate-400 transition hover:text-sky-500"
           >
             Compétences
           </a>
 
           <a
             href="#experience"
-            class="text-sm text-slate-400 transition hover:text-blue-500"
+            class="text-sm text-slate-400 transition hover:text-sky-500"
           >
             Expériences
           </a>
 
           <a
             href="#projects"
-            class="text-sm text-slate-400 transition hover:text-blue-500"
+            class="text-sm text-slate-400 transition hover:text-sky-500"
           >
             Projet
           </a>
 
           <a
             href="#contact"
-            class="text-sm text-slate-400 transition hover:text-blue-500"
+            class="text-sm text-slate-400 transition hover:text-sky-500"
           >
             Contact
           </a>
@@ -82,7 +82,7 @@ export default {
             href="https://github.com/Abdellahtitou"
             target="_blank"
             rel="noopener noreferrer"
-            class="transition hover:text-blue-500"
+            class="transition hover:text-sky-500"
           >
             GitHub
           </a>
@@ -91,7 +91,7 @@ export default {
             href="https://www.linkedin.com/in/titou-abdellah-40b6a1199"
             target="_blank"
             rel="noopener noreferrer"
-            class="transition hover:text-blue-500"
+            class="transition hover:text-sky-500"
           >
             LinkedIn
           </a>

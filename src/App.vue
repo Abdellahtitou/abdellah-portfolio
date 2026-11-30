@@ -32,9 +32,9 @@ onMounted(() => {
 <template>
   <Navbar />
 
-  <main class="relative overflow-hidden bg-[#070b14]">
-    <div class="absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circle_at_top,_rgba(96,165,250,0.12),_transparent_60%)]" />
-    <div class="absolute inset-x-0 top-[30rem] h-96 bg-[radial-gradient(circle_at_center,_rgba(239,68,68,0.06),_transparent_60%)]" />
+  <main class="relative overflow-hidden bg-[var(--bg-primary)]">
+    <div class="absolute inset-x-0 top-0 h-80 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.12),_transparent_60%)]" />
+    <div class="absolute inset-x-0 top-[30rem] h-96 bg-[radial-gradient(circle_at_center,_rgba(56,189,248,0.06),_transparent_60%)]" />
 
     <div class="relative z-10">
       <Hero />

@@ -1,48 +1,48 @@
 <script setup lang="ts">
 const architecture = [
   {
-    step: '01',
-    title: 'Frontend',
-    subtitle: 'Interface utilisateur',
-    technologies: ['Vue 3', 'TypeScript', 'Vite'],
+    step: "01",
+    title: "Frontend",
+    subtitle: "Interface utilisateur",
+    technologies: ["Vue 3", "TypeScript", "Vite"],
     description:
-      'Interface moderne et dynamique permettant de gérer les véhicules, clients, locations et différentes opérations.',
-    icon: 'frontend',
+      "Interface moderne et dynamique permettant de gérer les véhicules, clients, locations et différentes opérations.",
+    icon: "frontend",
   },
   {
-    step: '02',
-    title: 'API REST',
-    subtitle: 'Communication',
-    technologies: ['REST API', 'JSON', 'JWT'],
+    step: "02",
+    title: "API REST",
+    subtitle: "Communication",
+    technologies: ["REST API", "JSON", "JWT"],
     description:
-      'Communication entre le Frontend et le Backend à travers des requêtes HTTP sécurisées.',
-    icon: 'api',
+      "Communication entre le Frontend et le Backend à travers des requêtes HTTP sécurisées.",
+    icon: "api",
   },
   {
-    step: '03',
-    title: 'Backend',
-    subtitle: 'Logique métier',
-    technologies: ['Laravel', 'PHP'],
+    step: "03",
+    title: "Backend",
+    subtitle: "Logique métier",
+    technologies: ["Laravel", "PHP"],
     description:
       "Gestion de la logique métier, de l'authentification, des utilisateurs et des opérations de l'application.",
-    icon: 'backend',
+    icon: "backend",
   },
   {
-    step: '04',
-    title: 'Base de données',
-    subtitle: 'Stockage',
-    technologies: ['MySQL', 'SQL'],
+    step: "04",
+    title: "Base de données",
+    subtitle: "Stockage",
+    technologies: ["MySQL", "SQL"],
     description:
       "Stockage et organisation des données liées aux véhicules, clients, locations, contrats et maintenance.",
-    icon: 'database',
+    icon: "database",
   },
-]
+];
 </script>
 
 <script lang="ts">
 export default {
-  name: 'ProjectArchitecture',
-}
+  name: "ProjectArchitecture",
+};
 </script>
 
 <template>
@@ -50,20 +50,15 @@ export default {
     <div class="mx-auto max-w-6xl">
       <!-- Header -->
       <div class="mb-16 text-center">
-        <p
-          class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-500"
-        >
+        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-sky-500">
           Architecture
         </p>
 
-        <h2 class="text-4xl font-bold text-white md:text-5xl">
-          Architecture du projet
-        </h2>
+        <h2 class="text-4xl font-bold text-white md:text-5xl">Architecture du projet</h2>
 
         <p class="mx-auto mt-4 max-w-2xl text-slate-400">
-          Une architecture Frontend / Backend basée sur une API REST pour
-          assurer une communication claire entre les différentes parties de
-          l'application.
+          Une architecture Frontend / Backend basée sur une API REST pour assurer une
+          communication claire entre les différentes parties de l'application.
         </p>
       </div>
 
@@ -71,25 +66,23 @@ export default {
       <div class="relative">
         <!-- Connection line desktop -->
         <div
-          class="absolute left-[12%] right-[12%] top-24 hidden h-px bg-gradient-to-r from-blue-500/10 via-blue-500/50 to-blue-500/10 lg:block"
+          class="absolute left-[12%] right-[12%] top-24 hidden h-px bg-gradient-to-r from-sky-500/10 via-sky-500/50 to-sky-500/10 lg:block"
         ></div>
 
         <div class="grid gap-6 lg:grid-cols-4">
           <article
             v-for="item in architecture"
             :key="item.step"
-            class="group relative rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition duration-300 hover:-translate-y-2 hover:border-blue-500/40 hover:bg-slate-900"
+            class="group relative rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition duration-300 hover:-translate-y-2 hover:border-sky-500/40 hover:bg-slate-900"
           >
             <!-- Step -->
             <div class="mb-6 flex items-center justify-between">
-              <span
-                class="text-xs font-bold tracking-widest text-blue-500"
-              >
+              <span class="text-xs font-bold tracking-widest text-sky-500">
                 {{ item.step }}
               </span>
 
               <div
-                class="flex h-12 w-12 items-center justify-center rounded-xl border border-slate-700 bg-slate-950 text-blue-500 transition group-hover:border-blue-500/40 group-hover:bg-blue-500/10"
+                class="flex h-12 w-12 items-center justify-center rounded-xl border border-slate-700 bg-slate-950 text-sky-500 transition group-hover:border-sky-500/40 group-hover:bg-sky-500/10"
               >
                 <!-- Frontend -->
                 <svg
@@ -152,12 +145,7 @@ export default {
                   stroke="currentColor"
                   class="h-6 w-6"
                 >
-                  <ellipse
-                    cx="12"
-                    cy="5"
-                    rx="7.5"
-                    ry="3"
-                  />
+                  <ellipse cx="12" cy="5" rx="7.5" ry="3" />
                   <path
                     stroke-linecap="round"
                     stroke-linejoin="round"
@@ -172,7 +160,7 @@ export default {
               {{ item.title }}
             </h3>
 
-            <p class="mt-1 text-sm font-medium text-blue-500">
+            <p class="mt-1 text-sm font-medium text-sky-500">
               {{ item.subtitle }}
             </p>
 
@@ -196,14 +184,12 @@ export default {
 
       <!-- Architecture explanation -->
       <div
-        class="mt-10 overflow-hidden rounded-3xl border border-blue-500/20 bg-slate-900"
+        class="mt-10 overflow-hidden rounded-3xl border border-sky-500/20 bg-slate-900"
       >
         <div class="grid lg:grid-cols-2">
           <!-- Left -->
           <div class="p-8 md:p-10">
-            <p
-              class="text-sm font-semibold uppercase tracking-[0.2em] text-blue-500"
-            >
+            <p class="text-sm font-semibold uppercase tracking-[0.2em] text-sky-500">
               Flux de données
             </p>
 
@@ -212,24 +198,21 @@ export default {
             </h3>
 
             <p class="mt-5 leading-8 text-slate-400">
-              L'utilisateur interagit avec l'interface Vue.js. Les actions
-              sont envoyées au Backend Laravel à travers l'API REST. Laravel
-              traite les données et communique avec MySQL avant de retourner
-              une réponse au Frontend.
+              L'utilisateur interagit avec l'interface Vue.js. Les actions sont envoyées
+              au Backend Laravel à travers l'API REST. Laravel traite les données et
+              communique avec MySQL avant de retourner une réponse au Frontend.
             </p>
 
             <div class="mt-7 space-y-4">
               <div class="flex items-start gap-4">
                 <div
-                  class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-500/10 text-sm font-bold text-blue-500"
+                  class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500/10 text-sm font-bold text-sky-500"
                 >
                   1
                 </div>
 
                 <div>
-                  <h4 class="font-semibold text-white">
-                    Action utilisateur
-                  </h4>
+                  <h4 class="font-semibold text-white">Action utilisateur</h4>
                   <p class="mt-1 text-sm leading-6 text-slate-500">
                     L'utilisateur effectue une action depuis l'interface.
                   </p>
@@ -238,15 +221,13 @@ export default {
 
               <div class="flex items-start gap-4">
                 <div
-                  class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-500/10 text-sm font-bold text-blue-500"
+                  class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500/10 text-sm font-bold text-sky-500"
                 >
                   2
                 </div>
 
                 <div>
-                  <h4 class="font-semibold text-white">
-                    Requête API
-                  </h4>
+                  <h4 class="font-semibold text-white">Requête API</h4>
                   <p class="mt-1 text-sm leading-6 text-slate-500">
                     Vue.js envoie une requête HTTP vers l'API Laravel.
                   </p>
@@ -255,15 +236,13 @@ export default {
 
               <div class="flex items-start gap-4">
                 <div
-                  class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-500/10 text-sm font-bold text-blue-500"
+                  class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500/10 text-sm font-bold text-sky-500"
                 >
                   3
                 </div>
 
                 <div>
-                  <h4 class="font-semibold text-white">
-                    Traitement Backend
-                  </h4>
+                  <h4 class="font-semibold text-white">Traitement Backend</h4>
                   <p class="mt-1 text-sm leading-6 text-slate-500">
                     Laravel traite la logique métier et les données.
                   </p>
@@ -272,18 +251,15 @@ export default {
 
               <div class="flex items-start gap-4">
                 <div
-                  class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-500/10 text-sm font-bold text-blue-500"
+                  class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500/10 text-sm font-bold text-sky-500"
                 >
                   4
                 </div>
 
                 <div>
-                  <h4 class="font-semibold text-white">
-                    Réponse
-                  </h4>
+                  <h4 class="font-semibold text-white">Réponse</h4>
                   <p class="mt-1 text-sm leading-6 text-slate-500">
-                    Les données sont retournées au Frontend et affichées à
-                    l'utilisateur.
+                    Les données sont retournées au Frontend et affichées à l'utilisateur.
                   </p>
                 </div>
               </div>
@@ -297,14 +273,12 @@ export default {
             <div class="w-full max-w-sm space-y-4">
               <!-- Frontend -->
               <div
-                class="rounded-2xl border border-blue-500/30 bg-blue-500/5 p-5 text-center"
+                class="rounded-2xl border border-sky-500/30 bg-sky-500/5 p-5 text-center"
               >
-                <p class="text-xs font-semibold uppercase tracking-wider text-blue-500">
+                <p class="text-xs font-semibold uppercase tracking-wider text-sky-500">
                   Frontend
                 </p>
-                <p class="mt-2 text-lg font-bold text-white">
-                  Vue 3 + TypeScript
-                </p>
+                <p class="mt-2 text-lg font-bold text-white">Vue 3 + TypeScript</p>
               </div>
 
               <!-- Arrow -->
@@ -327,14 +301,12 @@ export default {
 
               <!-- API -->
               <div
-                class="rounded-2xl border border-blue-500/30 bg-blue-500/5 p-5 text-center"
+                class="rounded-2xl border border-sky-500/30 bg-sky-500/5 p-5 text-center"
               >
-                <p class="text-xs font-semibold uppercase tracking-wider text-blue-400">
+                <p class="text-xs font-semibold uppercase tracking-wider text-sky-400">
                   API REST
                 </p>
-                <p class="mt-2 text-lg font-bold text-white">
-                  HTTP + JSON + JWT
-                </p>
+                <p class="mt-2 text-lg font-bold text-white">HTTP + JSON + JWT</p>
               </div>
 
               <!-- Arrow -->
@@ -357,14 +329,12 @@ export default {
 
               <!-- Backend -->
               <div
-                class="rounded-2xl border border-red-500/30 bg-red-500/5 p-5 text-center"
+                class="rounded-2xl border border-sky-500/30 bg-sky-500/5 p-5 text-center"
               >
-                <p class="text-xs font-semibold uppercase tracking-wider text-red-400">
+                <p class="text-xs font-semibold uppercase tracking-wider text-sky-400">
                   Backend
                 </p>
-                <p class="mt-2 text-lg font-bold text-white">
-                  Laravel + PHP
-                </p>
+                <p class="mt-2 text-lg font-bold text-white">Laravel + PHP</p>
               </div>
 
               <!-- Arrow -->
@@ -392,9 +362,7 @@ export default {
                 <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">
                   Database
                 </p>
-                <p class="mt-2 text-lg font-bold text-white">
-                  MySQL
-                </p>
+                <p class="mt-2 text-lg font-bold text-white">MySQL</p>
               </div>
             </div>
           </div>
@@ -408,10 +376,9 @@ export default {
         <p class="text-sm leading-7 text-slate-400">
           <span class="font-semibold text-white">Architecture Full Stack :</span>
           Vue 3 pour le Frontend,
-          <span class="text-blue-400">Laravel</span> pour le Backend,
-          une <span class="text-blue-400">API REST</span> pour la communication
-          et <span class="text-blue-400">MySQL</span> pour la gestion des
-          données.
+          <span class="text-sky-400">Laravel</span> pour le Backend, une
+          <span class="text-sky-400">API REST</span> pour la communication et
+          <span class="text-sky-400">MySQL</span> pour la gestion des données.
         </p>
       </div>
     </div>

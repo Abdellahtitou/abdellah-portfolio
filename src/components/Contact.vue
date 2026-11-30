@@ -33,7 +33,7 @@ export default {
     <div class="mx-auto max-w-6xl">
       <!-- Header -->
       <div class="mb-14 text-center">
-        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-500">
+        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-sky-500">
           Contact
         </p>
 
@@ -46,8 +46,8 @@ export default {
       </div>
 
       <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
-        <div class="rounded-3xl border border-slate-800 bg-slate-950 p-8 shadow-[0_18px_40px_rgba(15,23,42,0.25)] md:p-10">
-          <span class="inline-flex rounded-full border border-blue-500/30 bg-blue-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-400">
+        <div class="rounded-3xl border border-slate-800 bg-slate-950 p-8 shadow-[0_18px_40px_rgba(0,0,0,0.25)] md:p-10">
+          <span class="inline-flex rounded-full border border-sky-500/30 bg-sky-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-sky-400">
             Disponible
           </span>
 
@@ -62,10 +62,10 @@ export default {
             <!-- Email -->
             <a
               :href="`mailto:${email}`"
-              class="group flex items-center gap-4 rounded-2xl border border-slate-800 bg-slate-900 p-4 transition hover:border-blue-500/40"
+              class="group flex items-center gap-4 rounded-2xl border border-slate-800 bg-slate-900 p-4 transition hover:border-sky-500/40"
             >
               <div
-                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-500"
+                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-500/10 text-sky-500"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -89,7 +89,7 @@ export default {
                 </p>
 
                 <p
-                  class="mt-1 truncate text-sm font-medium text-slate-200 transition group-hover:text-blue-400"
+                  class="mt-1 truncate text-sm font-medium text-slate-200 transition group-hover:text-sky-400"
                 >
                   {{ email }}
                 </p>
@@ -99,10 +99,10 @@ export default {
             <!-- Phone -->
             <a
               href="tel:+212669266600"
-              class="group flex items-center gap-4 rounded-2xl border border-slate-800 bg-slate-900 p-4 transition hover:border-blue-500/40"
+              class="group flex items-center gap-4 rounded-2xl border border-slate-800 bg-slate-900 p-4 transition hover:border-sky-500/40"
             >
               <div
-                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-500"
+                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-500/10 text-sky-500"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -126,7 +126,7 @@ export default {
                 </p>
 
                 <p
-                  class="mt-1 text-sm font-medium text-slate-200 transition group-hover:text-blue-400"
+                  class="mt-1 text-sm font-medium text-slate-200 transition group-hover:text-sky-400"
                 >
                   06 69 26 66 00
                 </p>
@@ -138,7 +138,7 @@ export default {
               class="flex items-center gap-4 rounded-2xl border border-slate-800 bg-slate-900 p-4"
             >
               <div
-                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-500"
+                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-500/10 text-sky-500"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -183,7 +183,7 @@ export default {
                 href="https://github.com/Abdellahtitou"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-blue-500 hover:text-blue-400"
+                class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-sky-500 hover:text-sky-400"
               >
                 GitHub
               </a>
@@ -192,7 +192,7 @@ export default {
                 href="https://www.linkedin.com/in/titou-abdellah-40b6a1199"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-blue-500 hover:text-blue-400"
+                class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-sky-500 hover:text-sky-400"
               >
                 LinkedIn
               </a>
@@ -201,7 +201,7 @@ export default {
                 href="https://wa.me/212669266600"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-green-500 hover:text-green-400"
+                class="rounded-xl border border-slate-800 bg-slate-900 px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-sky-500 hover:text-sky-400"
               >
                 WhatsApp
               </a>
@@ -210,7 +210,7 @@ export default {
         </div>
 
         <!-- Form -->
-        <div class="rounded-3xl border border-slate-800 bg-slate-950 p-8 shadow-[0_18px_40px_rgba(15,23,42,0.2)] md:p-10">
+        <div class="rounded-3xl border border-slate-800 bg-slate-950 p-8 shadow-[0_18px_40px_rgba(0,0,0,0.2)] md:p-10">
           <h3 class="text-2xl font-bold text-white">Envoyer un message</h3>
 
           <p class="mt-2 text-sm text-slate-500">
@@ -218,8 +218,8 @@ export default {
           </p>
 
           <div class="mt-5 flex gap-3">
-            <span class="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">Réponse rapide</span>
-            <span class="rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1 text-xs font-medium text-blue-300">Ouvert aux missions</span>
+            <span class="rounded-full border border-sky-500/20 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-300">Réponse rapide</span>
+            <span class="rounded-full border border-sky-500/20 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-300">Ouvert aux missions</span>
           </div>
 
           <form class="mt-8 space-y-5" @submit.prevent="handleSubmit">
@@ -233,9 +233,9 @@ export default {
                 id="name"
                 name="name"
                 type="text"
-                required
+                requigreen
                 placeholder="Votre nom"
-                class="w-full rounded-xl border border-slate-800 bg-slate-900 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-slate-600 focus:border-blue-500"
+                class="w-full rounded-xl border border-slate-800 bg-slate-900 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-slate-600 focus:border-sky-500"
               />
             </div>
 
@@ -249,9 +249,9 @@ export default {
                 id="email"
                 name="email"
                 type="email"
-                required
+                requigreen
                 placeholder="votre@email.com"
-                class="w-full rounded-xl border border-slate-800 bg-slate-900 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-slate-600 focus:border-blue-500"
+                class="w-full rounded-xl border border-slate-800 bg-slate-900 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-slate-600 focus:border-sky-500"
               />
             </div>
 
@@ -265,15 +265,15 @@ export default {
                 id="message"
                 name="message"
                 rows="6"
-                required
+                requigreen
                 placeholder="Écrivez votre message..."
-                class="w-full resize-none rounded-xl border border-slate-800 bg-slate-900 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-slate-600 focus:border-blue-500"
+                class="w-full resize-none rounded-xl border border-slate-800 bg-slate-900 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-slate-600 focus:border-sky-500"
               ></textarea>
             </div>
 
             <button
               type="submit"
-              class="flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:-translate-y-0.5 hover:bg-blue-700"
+              class="flex w-full items-center justify-center gap-2 rounded-xl bg-sky-600 px-6 py-3.5 font-semibold text-white shadow-lg shadow-sky-600/20 transition hover:-translate-y-0.5 hover:bg-sky-700"
             >
               Envoyer le message
 

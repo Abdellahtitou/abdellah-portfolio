@@ -9,7 +9,7 @@ export default {
     <div class="mx-auto max-w-6xl">
       <div class="mb-14 text-center">
         <p
-          class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-500"
+          class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-sky-500"
         >
           À propos
         </p>
@@ -27,10 +27,10 @@ export default {
 
       <div class="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
         <div
-          class="rounded-3xl border border-slate-800 bg-slate-900/60 p-8 shadow-[0_15px_40px_rgba(15,23,42,0.25)] md:p-10"
+          class="rounded-3xl border border-slate-800 bg-slate-900/60 p-8 shadow-[0_15px_40px_rgba(0,0,0,0.25)] md:p-10"
         >
           <div
-            class="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-500/10"
+            class="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-500/10"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -38,7 +38,7 @@ export default {
               viewBox="0 0 24 24"
               stroke-width="1.5"
               stroke="currentColor"
-              class="h-7 w-7 text-blue-500"
+              class="h-7 w-7 text-sky-500"
             >
               <path
                 stroke-linecap="round"
@@ -52,7 +52,7 @@ export default {
             Abdellah Titou
           </h3>
 
-          <p class="mt-1 font-medium text-blue-500">
+          <p class="mt-1 font-medium text-sky-500">
             Développeur Web Full Stack Junior
           </p>
 
@@ -74,13 +74,13 @@ export default {
 
             <p>
               J’ai travaillé sur plusieurs projets d’application web avec
-              <span class="font-medium text-blue-400">Vue.js</span>,
-              <span class="font-medium text-blue-400">React.js</span>,
-              <span class="font-medium text-blue-400">Laravel</span>,
-              <span class="font-medium text-blue-400">Node.js</span>,
+              <span class="font-medium text-sky-400">Vue.js</span>,
+              <span class="font-medium text-sky-400">React.js</span>,
+              <span class="font-medium text-sky-400">Laravel</span>,
+              <span class="font-medium text-sky-400">Node.js</span>,
               en plus de bases de données comme
-              <span class="font-medium text-blue-400">MySQL</span> et
-              <span class="font-medium text-blue-400">MongoDB</span>.
+              <span class="font-medium text-sky-400">MySQL</span> et
+              <span class="font-medium text-sky-400">MongoDB</span>.
             </p>
           </div>
 
@@ -102,11 +102,11 @@ export default {
 
         <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
           <div
-            class="group rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-blue-500/30"
+            class="group rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/30"
           >
             <div class="flex items-start gap-4">
               <div
-                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10"
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-500/10"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -114,7 +114,7 @@ export default {
                   viewBox="0 0 24 24"
                   stroke-width="1.5"
                   stroke="currentColor"
-                  class="h-5 w-5 text-blue-500"
+                  class="h-5 w-5 text-sky-500"
                 >
                   <path
                     stroke-linecap="round"
@@ -134,11 +134,11 @@ export default {
           </div>
 
           <div
-            class="group rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-blue-500/30"
+            class="group rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/30"
           >
             <div class="flex items-start gap-4">
               <div
-                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10"
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-500/10"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -146,7 +146,7 @@ export default {
                   viewBox="0 0 24 24"
                   stroke-width="1.5"
                   stroke="currentColor"
-                  class="h-5 w-5 text-blue-500"
+                  class="h-5 w-5 text-sky-500"
                 >
                   <path
                     stroke-linecap="round"
@@ -165,11 +165,11 @@ export default {
           </div>
 
           <div
-            class="group rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-blue-500/30"
+            class="group rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition hover:-translate-y-1 hover:border-sky-500/30"
           >
             <div class="flex items-start gap-4">
               <div
-                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10"
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-500/10"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -177,7 +177,7 @@ export default {
                   viewBox="0 0 24 24"
                   stroke-width="1.5"
                   stroke="currentColor"
-                  class="h-5 w-5 text-blue-500"
+                  class="h-5 w-5 text-sky-500"
                 >
                   <path
                     stroke-linecap="round"

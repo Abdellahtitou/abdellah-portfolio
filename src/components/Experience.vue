@@ -2,7 +2,7 @@
 const experiences = [
   {
     company: 'IBN MAROC',
-    period: 'Septembre 2024 — Janvier 2025',
+    period: 'Septembre 2025 — Janvier 2026',
     duration: '4 mois',
     role: 'Stagiaire Développeur Full Stack',
     description:
@@ -30,7 +30,7 @@ const experiences = [
 
   {
     company: 'ERYX',
-    period: 'Mai 2024 — Août 2024',
+    period: 'Mai 2025 — Août 2025',
     duration: '3 mois',
     role: 'Stagiaire Développeur Full Stack',
     location: 'Rabat',
@@ -96,7 +96,7 @@ export default {
       <!-- Header -->
       <div class="mb-16 text-center">
         <p
-          class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-500"
+          class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-sky-500"
         >
           Parcours professionnel
         </p>
@@ -126,7 +126,7 @@ export default {
           >
             <!-- Timeline point -->
             <div
-              class="absolute left-4 top-8 z-10 hidden h-3 w-3 -translate-x-1/2 rounded-full border-2 border-blue-500 bg-slate-950 md:left-1/2 md:block"
+              class="absolute left-4 top-8 z-10 hidden h-3 w-3 -translate-x-1/2 rounded-full border-2 border-sky-500 bg-slate-950 md:left-1/2 md:block"
             ></div>
 
             <div
@@ -144,7 +144,7 @@ export default {
               >
                 <div class="max-w-sm pt-6">
                   <span
-                    class="text-sm font-semibold uppercase tracking-wider text-blue-500"
+                    class="text-sm font-semibold uppercase tracking-wider text-sky-500"
                   >
                     {{ experience.period }}
                   </span>
@@ -161,14 +161,14 @@ export default {
                   class="rounded-2xl border p-7 transition duration-300 md:p-8"
                   :class="
                     experience.featured
-                      ? 'border-blue-500/30 bg-blue-950/20 shadow-xl shadow-blue-950/10'
+                      ? 'border-sky-500/30 bg-sky-950/20 shadow-xl shadow-sky-950/10'
                       : 'border-slate-800 bg-slate-950 hover:border-slate-700'
                   "
                 >
                   <!-- Mobile date -->
                   <div class="mb-5 md:hidden">
                     <span
-                      class="text-xs font-semibold uppercase tracking-wider text-blue-500"
+                      class="text-xs font-semibold uppercase tracking-wider text-sky-500"
                     >
                       {{ experience.period }}
                     </span>
@@ -190,13 +190,13 @@ export default {
 
                         <span
                           v-if="experience.featured"
-                          class="rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1 text-xs font-medium text-blue-400"
+                          class="rounded-full border border-sky-500/20 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-400"
                         >
                           Expérience principale
                         </span>
                       </div>
 
-                      <p class="mt-2 font-medium text-blue-400">
+                      <p class="mt-2 font-medium text-sky-400">
                         {{ experience.role }}
                       </p>
                     </div>
@@ -229,7 +229,7 @@ export default {
                         class="flex items-start gap-3 text-sm leading-6 text-slate-400"
                       >
                         <span
-                          class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500"
+                          class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500"
                         ></span>
 
                         <span>{{ mission }}</span>

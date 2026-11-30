@@ -7,14 +7,14 @@ export default {
 <template>
   <section
     id="home"
-    class="relative flex min-h-screen items-center overflow-hidden bg-[#07131f] px-6 py-28"
+    class="relative flex min-h-screen items-center overflow-hidden bg-[var(--bg-primary)] px-6 py-28"
   >
     <div
-      class="absolute left-0 top-1/4 h-96 w-96 rounded-full bg-blue-500/15 blur-3xl"
+      class="absolute left-0 top-1/4 h-96 w-96 rounded-full bg-sky-500/15 blur-3xl"
     ></div>
 
     <div
-      class="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-red-500/10 blur-3xl"
+      class="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-sky-500/10 blur-3xl"
     ></div>
 
     <div
@@ -22,38 +22,38 @@ export default {
     >
       <div class="animate-fade-up">
         <div
-          class="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-500/10 px-4 py-2 shadow-[0_0_20px_rgba(52,211,153,0.12)]"
+          class="mb-6 inline-flex items-center gap-2 rounded-full border border-sky-400/20 bg-sky-500/10 px-4 py-2 shadow-[0_0_20px_rgba(56,189,248,0.12)]"
         >
-          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          <span class="h-2 w-2 rounded-full bg-sky-400"></span>
 
-          <span class="text-sm font-medium text-emerald-300">
+          <span class="text-sm font-medium text-sky-300">
             Disponible pour une opportunité junior
           </span>
         </div>
 
-        <p class="mb-4 text-lg font-medium text-blue-400">Bonjour, je suis</p>
+        <p class="mb-4 text-lg font-medium text-sky-400">Bonjour, je suis</p>
 
         <h1
           class="text-5xl font-bold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl"
         >
           Abdellah
-          <span class="bg-gradient-to-r from-blue-400 via-blue-300 to-red-400 bg-clip-text text-transparent">Titou</span>
+          <span class="text-sky-400">Titou</span>
         </h1>
 
         <h2
           class="mt-5 text-2xl font-semibold leading-relaxed text-slate-300 md:text-3xl"
         >
           Développeur Web
-          <span class="text-blue-400">Full Stack Junior</span>
+          <span class="text-sky-400">Full Stack Junior</span>
         </h2>
 
         <p class="mt-6 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
           Je développe des applications web modernes avec une approche
           <span class="font-medium text-slate-200">Frontend & Backend</span>. Je travaille
-          principalement avec <span class="font-medium text-blue-400">Vue.js</span>,
-          <span class="font-medium text-blue-400">React.js</span>,
-          <span class="font-medium text-blue-400">Laravel</span> et
-          <span class="font-medium text-blue-400">Node.js</span>.
+          principalement avec <span class="font-medium text-sky-400">Vue.js</span>,
+          <span class="font-medium text-sky-400">React.js</span>,
+          <span class="font-medium text-sky-400">Laravel</span> et
+          <span class="font-medium text-sky-400">Node.js</span>.
         </p>
 
         <p class="mt-4 max-w-2xl text-sm leading-7 text-slate-500">
@@ -64,14 +64,14 @@ export default {
         <div class="mt-8 flex flex-wrap gap-4">
           <a
             href="#projects"
-            class="rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-6 py-3 font-medium text-white shadow-[0_18px_30px_rgba(59,130,246,0.32)] transition hover:-translate-y-0.5 hover:brightness-110"
+            class="rounded-xl bg-gradient-to-r from-sky-600 to-sky-500 px-6 py-3 font-medium text-white shadow-[0_18px_30px_rgba(56,189,248,0.32)] transition hover:-translate-y-0.5 hover:brightness-110"
           >
             Voir mon projet
           </a>
 
           <a
             href="#contact"
-            class="rounded-xl border border-slate-700 bg-slate-900/60 px-6 py-3 font-medium text-slate-200 transition hover:-translate-y-0.5 hover:border-blue-400 hover:text-blue-400"
+            class="rounded-xl border border-slate-700 bg-slate-900/60 px-6 py-3 font-medium text-slate-200 transition hover:-translate-y-0.5 hover:border-sky-400 hover:text-sky-400"
           >
             Me contacter
           </a>
@@ -91,7 +91,7 @@ export default {
             href="https://github.com/Abdellahtitou"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-sm font-medium text-slate-400 transition hover:text-blue-400"
+            class="text-sm font-medium text-slate-400 transition hover:text-sky-400"
           >
             GitHub →
           </a>
@@ -100,7 +100,7 @@ export default {
             href="https://www.linkedin.com/in/titou-abdellah-40b6a1199"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-sm font-medium text-slate-400 transition hover:text-blue-400"
+            class="text-sm font-medium text-slate-400 transition hover:text-sky-400"
           >
             LinkedIn →
           </a>
@@ -109,14 +109,14 @@ export default {
             href="https://wa.me/212669266600"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-sm font-medium text-slate-400 transition hover:text-blue-400"
+            class="text-sm font-medium text-slate-400 transition hover:text-sky-400"
           >
             WhatsApp →
           </a>
 
           <a
             href="mailto:titou.abdellah2004@gmail.com"
-            class="text-sm font-medium text-slate-400 transition hover:text-blue-400"
+            class="text-sm font-medium text-slate-400 transition hover:text-sky-400"
           >
             Email →
           </a>
@@ -125,10 +125,10 @@ export default {
 
       <div class="flex justify-center lg:justify-end">
         <div class="relative">
-          <div class="absolute inset-0 rounded-full bg-blue-500/20 blur-3xl"></div>
+          <div class="absolute inset-0 rounded-full bg-sky-500/20 blur-3xl"></div>
 
           <div
-            class="relative flex h-72 w-72 animate-float items-center justify-center rounded-full border border-blue-500/30 bg-[linear-gradient(135deg,rgba(15,23,42,0.96),rgba(30,41,59,0.9))] p-2 shadow-[0_25px_60px_rgba(59,130,246,0.18)] sm:h-80 sm:w-80 lg:h-96 lg:w-96"
+            class="relative flex h-72 w-72 animate-float items-center justify-center rounded-full border border-sky-500/30 bg-[linear-gradient(135deg,rgba(15,23,42,0.96),rgba(30,41,59,0.9))] p-2 shadow-[0_25px_60px_rgba(56,189,248,0.18)] sm:h-80 sm:w-80 lg:h-96 lg:w-96"
           >
             <div
               class="h-full w-full overflow-hidden rounded-full border-4 border-slate-700/80"
@@ -142,15 +142,15 @@ export default {
           </div>
 
           <div
-            class="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-blue-500/30 bg-slate-900/90 px-5 py-2.5 shadow-[0_10px_25px_rgba(59,130,246,0.15)]"
+            class="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-sky-500/30 bg-slate-900/90 px-5 py-2.5 shadow-[0_10px_25px_rgba(56,189,248,0.15)]"
           >
-            <span class="text-sm font-semibold text-blue-400">
+            <span class="text-sm font-semibold text-sky-400">
               Full Stack Developer
             </span>
           </div>
 
           <div
-            class="absolute -right-4 top-10 hidden rounded-xl border border-slate-700 bg-slate-900/90 px-4 py-3 shadow-[0_12px_28px_rgba(15,23,42,0.35)] sm:block"
+            class="absolute -right-4 top-10 hidden rounded-xl border border-slate-700 bg-slate-900/90 px-4 py-3 shadow-[0_12px_28px_rgba(0,0,0,0.35)] sm:block"
           >
             <p class="text-xs text-slate-500">Stack principale</p>
             <p class="mt-1 text-sm font-semibold text-white">Laravel · Vue.js</p>
